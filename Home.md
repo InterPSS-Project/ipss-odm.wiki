@@ -1,6 +1,4 @@
-Welcome to the ipss-odm wiki!
-
-## JSON Scheme
+## JSON Schema
 
 * Install Eclipse Web Developer Tools to edit json schems
 

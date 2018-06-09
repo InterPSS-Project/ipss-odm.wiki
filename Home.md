@@ -11,6 +11,7 @@
 
 
 **NOTE:** If you had the following error, you need to change your JRE to JDK verion, instead of the JRE version. 
+
 _Error: Could not find or load main class com.sun.tools.internal.xjc.XJCFacade_
 
 ## JSON Schema

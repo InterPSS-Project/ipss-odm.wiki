@@ -10,7 +10,7 @@
 ![generate_jaxb](https://user-images.githubusercontent.com/529196/41080308-bd259c48-69da-11e8-97ac-9699d3083b93.png)
 
 
-**NOTE:** If you had the following error, you need to change your JRE to JDK verion, instead of the JRE version. 
+**NOTE:** If you had the following error, you need to change your JRE to JDK version, instead of the JRE version. Or add JDK tools.jar to the project's Java Build Path.
 
 _Error: Could not find or load main class com.sun.tools.internal.xjc.XJCFacade_
 

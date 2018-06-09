@@ -10,6 +10,9 @@
 ![generate_jaxb](https://user-images.githubusercontent.com/529196/41080308-bd259c48-69da-11e8-97ac-9699d3083b93.png)
 
 
+**NOTE:** If you had the following error, you need to change your JRE to JDK verion, instead of the JRE version. 
+_Error: Could not find or load main class com.sun.tools.internal.xjc.XJCFacade_
+
 ## JSON Schema
 
 * Edit JSON doc
